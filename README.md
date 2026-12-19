@@ -56,7 +56,7 @@ Because Quest runs **Android (OpenGL ES 3.1 + ASTC)** while PCVR uses **Windows 
 - **May need porting / may not work:**
   - *Dog Companion* — did not trigger yet (no crash).
   - Mods that depend on PC-only C++ plugins (e.g. `UE4SS`, `MagicLeapLightEstimation`, `SteamVR`) or incompatible PC-only shaders/textures may need to be stripped or recooked.
-- **Chapter 1 status:** Supported by the same `libtwdmods.so` hook; Quest Store build testing is coming soon.
+- **Chapter 1 status:** Supported by the same `libtwdmods.so` hook; build testing is coming soon.
 
 > **Disclaimer:** Always back up your save data before patching. Only patch games you legally own. Because patching re-signs the APK with a custom modloader key, uninstalling/reinstalling once is required when switching from the stock signature (OBBs are moved aside automatically by the tool).
 
